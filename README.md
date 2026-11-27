@@ -4,7 +4,9 @@ I'm a software engineer working on backend systems and applied ML. I worked on c
 
 ## Hackathon projects
 
-- **[OzoneLayer](https://github.com/Harshvardhan-Garude/one-world-every-age)** — Built a browser safety companion with Joseph Bisaccia and Angela Liu. I worked on backend permission checks and text coaching. Games-track finalist at the Google and k-ID Build for Everyone Hackathon. [Demo at 43:46](https://k-id.com/events/build-for-everyone-san-francisco-2026).
+- **[LoRA post-training for a C++ coding agent](projects/vals-post-training.md)** — Our team fine-tuned Qwen3.5-9B on 78 successful tool-use trajectories using rank-32 LoRA adapters. Recorded event leaderboard scores improved from 19.15 to 29.11.
+
+- **[OzoneLayer](https://github.com/Harshvardhan-Garude/one-world-every-age)** — Built a browser safety companion with Joseph Bisaccia and Angela Liu. I worked on backend permission checks and text coaching. Games-track finalist at the Google and k-ID Build for Everyone Hackathon. [Demo at 43:46](https://vimeo.com/1242924498#t=43m46s).
 - **[Catalog Harness](https://github.com/Harshvardhan-Garude/catalog-harness)** — Built a product-catalog workflow that links model predictions to supplier evidence and sends conflicting records for review. Tested the policy on a held-out synthetic set at SF Tech Week.
 - **[Sentinel](https://github.com/akrai37/Sentinel)** — Co-built an AI incident-triage dashboard with Ankush Rai and Ray Hu, with chat and voice escalation. Our team won Best Use of VoiceOS and HypeScribe at SCU Hack-A-Stack.
 
